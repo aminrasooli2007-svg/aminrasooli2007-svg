@@ -13,7 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=aminrasooli2007-svg&style=for-the-badge&color=7C3AED" />
 </p>
 
-**Building ideas into functional, modern, and meaningful web applications.**
+**Building ideas into functional, modern, and meaningful software solutions.**
 
 </div>
 
@@ -23,7 +23,7 @@
 
 Hello! I'm **Amin Rasooli**, a Software Engineering student and Full-Stack Developer passionate about building modern web applications and solving real-world problems through technology.
 
-I enjoy working across both frontend and backend development, creating responsive user interfaces, developing application logic, and working with databases to build complete web solutions.
+I enjoy working across frontend and backend development, creating responsive user interfaces, developing server-side applications, designing APIs, and working with databases to build complete web solutions.
 
 My development approach focuses on:
 
@@ -62,19 +62,36 @@ I build responsive and interactive user interfaces with modern frontend technolo
 
 ### ⚡ Backend Development
 
-I work on server-side development, application logic, API development, and database management to build the functionality behind web applications.
+I work with backend technologies to develop server-side applications, build RESTful APIs, implement business logic, and connect applications to databases.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,django,nodejs,express&theme=dark" />
 
 </div>
 
 | Technology | Focus |
 |---|---|
 | Python | Programming fundamentals, OOP, and backend development |
-| Django | Server-side development and web application architecture |
-| PostgreSQL | Relational databases and data management |
+| Django | Backend development and web application architecture |
+| Node.js | Server-side JavaScript and asynchronous programming |
+| Express.js | REST API development, routing, and middleware |
+
+### 🗄️ Databases
+
+I work with relational databases to understand data modeling, database relationships, queries, and efficient data management.
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
+
+</div>
+
+| Technology | Focus |
+|---|---|
+| PostgreSQL | Relational database design and data management |
+| MySQL | SQL queries and relational database fundamentals |
+| SQLite | Lightweight database solutions and local application storage |
 
 ### 🛠️ Tools & Development Workflow
 
@@ -104,10 +121,11 @@ I'm continuously improving my development skills and working toward building com
 - 🎨 Improving responsive design and frontend architecture.
 - 🐍 Strengthening Python skills for backend development.
 - 🔧 Building backend applications with Django.
-- 🗄️ Improving database design and PostgreSQL skills.
+- 🟢 Exploring Node.js and Express.js for server-side development.
+- 🗄️ Improving database design and SQL skills.
 - 🔗 Understanding frontend-backend integration and REST APIs.
 - 🧠 Improving programming logic, debugging, and problem-solving.
-- 📦 Learning better software development practices and project structure.
+- 📦 Learning better software development practices and project architecture.
 
 ---
 
@@ -166,7 +184,7 @@ Here are some of my selected projects. Each project represents practical experie
 | Area | Focus |
 |---|---|
 | 🎨 Frontend | Modern interfaces and responsive applications |
-| ⚙️ Backend | Server-side logic and API development |
+| ⚙️ Backend | Server-side development and API architecture |
 | 🗄️ Databases | Relational database design and management |
 | 🧠 Problem Solving | Programming logic and debugging |
 | 🔄 Version Control | Git and GitHub workflows |
@@ -215,8 +233,6 @@ I'm always interested in connecting with developers, learning from the community
 <img src="https://media.giphy.com/media/13HgwGsXF0aiGU/giphy.gif" width="280" />
 
 <br />
-
-
 
 **Thanks for visiting my profile! 💜**
 
